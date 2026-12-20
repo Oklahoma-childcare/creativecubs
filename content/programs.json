@@ -1,0 +1,6 @@
+[
+ {"name":"Infants","age":"0–11 months","icon":"✿","description":"Ask about feeding, rest and daily care arrangements for your littlest cub."},
+ {"name":"Toddlers","age":"12–23 months","icon":"●","description":"Find out about routines and current care options for growing explorers."},
+ {"name":"Preschool","age":"2–4 years","icon":"★","description":"Ask about early learning activities, daily schedules and classroom arrangements."},
+ {"name":"School-age","age":"5 years and older","icon":"✦","description":"Contact the academy about school-age care, schedules and current age limits."}
+]
